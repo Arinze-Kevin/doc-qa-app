@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+.main {
+    background-color: #0f1117;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #a0aec0;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.card {
+    background-color: #1a1d27;
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #2d3148;
+}
+
+.card-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #7c83fd;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.8rem;
+}
+
+.answer-box {
+    background-color: #12151f;
+    border-left: 4px solid #7c83fd;
+    border-radius: 8px;
+    padding: 1.2rem 1.5rem;
+    color: #e2e8f0;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-top: 1rem;
+}
+
+.success-tag {
+    display: inline-block;
+    background-color: #1a3a2a;
+    color: #68d391;
+    padding: 0.3rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.stTextInput > div > div > input {
+    background-color: #12151f;
+    color: #ffffff;
+    border: 1px solid #2d3148;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: #7c83fd;
+    box-shadow: 0 0 0 2px rgba(124, 131, 253, 0.2);
+}
+
+div[data-testid="stFileUploader"] {
+    background-color: #12151f;
+    border: 2px dashed #2d3148;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+.footer {
+    text-align: center;
+    color: #4a5568;
+    font-size: 0.8rem;
+    margin-top: 3rem;
+}
